@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Chegu Neha Satya
 **Institution & Roll Identifier:** VIT-AP University | 23BCE7897
-**GitHub Repository Link:** <PASTE REPO URL>
-**Target Commit Hash:** <PASTE SHA>
+**GitHub Repository Link:** https://github.com/Nehachegu/yubi-bond-pricing-engine
+**Target Commit Hash:** See `main` HEAD (code verified at `fc0d1dc`; a commit cannot contain its own SHA, so the final SHA is recorded in the submission form)
 
 ## 1. Problem Definition
 Price fixed-coupon bonds deterministically and fast from JSON term sheets and quotes: day-count conventions, coupon schedules (short stubs, EOM, BDC), accrued interest, price-yield inversion, risk sensitivities, zero-curve/z-spread pricing, yield-shock analysis, and issuance demand elasticity.
