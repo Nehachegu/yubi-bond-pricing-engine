@@ -1,0 +1,103 @@
+{
+  "seed": 7,
+  "settle": "2026-12-07",
+  "environment": {
+    "python": "3.14.8",
+    "numpy": "2.5.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "arch": "arm64",
+    "cpu": "Apple M5",
+    "cpu_count": 10
+  },
+  "counts": {
+    "unique_bonds": 20000,
+    "scalar_unique_ops": 20000,
+    "batch_unique_ops": 20000,
+    "scalar_repeated_ops": 100000,
+    "batch_repeated_ops": 1000000,
+    "batch_yield_solve_unique_ops": 20000,
+    "batch_yield_solve_repeated_ops": 200000
+  },
+  "build_us_per_bond": 120.38713749971066,
+  "scalar_price_us": {
+    "p50": 0.417,
+    "p95": 2.708,
+    "p99": 7.875
+  },
+  "scalar_price_per_sec": 1323137.3253136217,
+  "scalar_yield_solves_per_sec": 138584.0424909761,
+  "yield_roundtrip_max_abs_err": 9.181544413650045e-14,
+  "unique_instruments": {
+    "unique_bonds": 20000,
+    "scalar_price_us": {
+      "p50": 0.417,
+      "p95": 2.708,
+      "p99": 7.875
+    },
+    "scalar_price_per_sec": 1323137.3253136217,
+    "scalar_yield_solve_us": {
+      "p50": 4.292,
+      "p95": 24.167,
+      "p99": 54.083
+    },
+    "scalar_yield_solves_per_sec": 138584.0424909761,
+    "batch_call_us": {
+      "p50": 245.792,
+      "p95": 279.458,
+      "p99": 298.583
+    },
+    "batch_price_per_sec": 79455684.06894465,
+    "batch_yield_solve_call_us": {
+      "p50": 7365.209,
+      "p95": 7712.417,
+      "p99": 7713.125
+    },
+    "batch_yield_solves_per_sec": 2705151.9911828493,
+    "batch_yield_roundtrip_max_abs_err": 9.875433804040767e-13
+  },
+  "batch_price_per_sec": 90970358.6186173,
+  "batch_yield_solves_per_sec": 2989951.8005417986,
+  "batch_yield_roundtrip_max_abs_err": 9.875433804040767e-13,
+  "repeated_portfolio_repricing": {
+    "portfolio_bonds": 20000,
+    "scalar_ops": 100000,
+    "scalar_price_us": {
+      "p50": 0.417,
+      "p95": 2.667,
+      "p99": 7.916
+    },
+    "scalar_price_per_sec": 1318677.6031984894,
+    "batch_ops": 1000000,
+    "batch_call_us": {
+      "p50": 10825.625,
+      "p95": 11804.167,
+      "p99": 11849.791
+    },
+    "batch_price_per_sec": 90970358.6186173,
+    "batch_yield_solve_ops": 200000,
+    "batch_yield_solve_call_us": {
+      "p50": 65935.75,
+      "p95": 67971.291,
+      "p99": 67971.291
+    },
+    "batch_yield_solves_per_sec": 2989951.8005417986
+  },
+  "parallel": {
+    "workers": 4,
+    "cold_build_ops": 20000,
+    "cold_build_per_sec_single_thread": 8306.535239301653,
+    "cold_build_per_sec_parallel": 20613.84686203576,
+    "cold_build_speedup": 2.481642016577878,
+    "scalar_price_ops": 20000,
+    "scalar_price_per_sec_parallel_with_ipc": 75962.17988872358
+  },
+  "memory": {
+    "tracemalloc_current_mb": 371.7220993041992,
+    "tracemalloc_peak_mb": 394.6105651855469,
+    "batch_1m_arrays_mb": 61.03515625,
+    "process_max_rss_mb": 1220.203125
+  },
+  "parity_samples": 300,
+  "parity_max_rel_err_price": 2.615905562208912e-14,
+  "parity_max_rel_err_risk": 1.6496953481810084e-14
+}

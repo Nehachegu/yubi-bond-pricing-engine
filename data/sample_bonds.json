@@ -1,0 +1,13 @@
+{
+  "holidays": ["2026-12-25", "2027-01-01", "2027-01-18", "2027-05-31", "2027-07-05"],
+  "bonds": [
+    {"isin": "UST10Y", "coupon": "0.0425", "frequency": 2, "issue": "2024-11-15", "maturity": "2034-11-15", "day_count": "ACT/ACT ICMA", "bdc": "Following"},
+    {"isin": "CORP5Y", "coupon": "0.0675", "frequency": 2, "issue": "2023-03-31", "maturity": "2028-03-31", "day_count": "30/360US", "bdc": "ModifiedFollowing", "eom": true},
+    {"isin": "EURO7Y", "coupon": "0.031", "frequency": 1, "issue": "2022-06-30", "maturity": "2029-06-30", "day_count": "30E/360", "bdc": "Following"},
+    {"isin": "ZERO3Y", "coupon": "0", "frequency": 2, "issue": "2025-02-28", "maturity": "2029-02-28", "day_count": "ACT/365F", "bdc": "Following", "eom": true},
+    {"isin": "STUB4Y", "coupon": "0.08", "frequency": 4, "issue": "2026-10-10", "maturity": "2030-08-15", "day_count": "ACT/360", "bdc": "Preceding"},
+    {"isin": "MONTHLY", "coupon": "0.095", "frequency": 12, "issue": "2025-01-31", "maturity": "2028-01-31", "day_count": "30/360US", "bdc": "ModifiedFollowing", "eom": true},
+    {"isin": "ISDA2Y", "coupon": "0.052", "frequency": 2, "issue": "2025-12-15", "maturity": "2028-12-15", "day_count": "ACT/ACT ISDA"},
+    {"isin": "NEGYLD", "coupon": "0.005", "frequency": 1, "issue": "2021-09-10", "maturity": "2031-09-10", "day_count": "30E/360"}
+  ]
+}

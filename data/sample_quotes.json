@@ -1,0 +1,10 @@
+[
+  {"isin": "UST10Y", "trade_date": "2026-12-04", "yield": "0.0418"},
+  {"isin": "CORP5Y", "trade_date": "2026-12-04", "clean_price": 101.25},
+  {"isin": "EURO7Y", "trade_date": "2026-12-04", "yield": "0.0295"},
+  {"isin": "ZERO3Y", "trade_date": "2026-12-04", "clean_price": 91.4},
+  {"isin": "STUB4Y", "trade_date": "2026-12-04", "yield": "0.0815"},
+  {"isin": "MONTHLY", "trade_date": "2026-12-04", "clean_price": 103.1},
+  {"isin": "ISDA2Y", "trade_date": "2026-12-04", "yield": "0.049"},
+  {"isin": "NEGYLD", "trade_date": "2026-12-04", "yield": "-0.004"}
+]
